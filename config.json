@@ -1,0 +1,8 @@
+{
+    "name": "corehandler-service",
+    "version": "1.0.361",
+    "private": false,
+    "environment": "production",
+    "build_id": 297,
+    "allow_public_access": true
+}
